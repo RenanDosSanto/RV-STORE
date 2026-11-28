@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>760</width><height>480</height></rect>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* RVSTORE_SOFT_THEME */
+QWidget {
+    background-color: #f6f4f1;
+    color: #3d3a36;
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    font-size: 13px;
+}
+QMainWindow, QDialog, QWidget#Form, QWidget#FormLista, QWidget#MainWindow {
+    background-color: #f6f4f1;
+}
+QLabel {
+    background: transparent;
+    color: #3d3a36;
+}
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit {
+    background-color: #ffffff;
+    color: #3d3a36;
+    border: 1px solid #ddd6cc;
+    border-radius: 8px;
+    padding: 7px 10px;
+    selection-background-color: #d4c4b0;
+    selection-color: #3d3a36;
+    min-height: 18px;
+}
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #c4b49e;
+    background-color: #fffcf8;
+}
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+QComboBox QAbstractItemView {
+    background: #ffffff;
+    border: 1px solid #ddd6cc;
+    selection-background-color: #e8dfd4;
+    selection-color: #3d3a36;
+}
+QTextEdit {
+    padding: 8px;
+}
+QCheckBox {
+    spacing: 8px;
+    background: transparent;
+}
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid #c4b49e;
+    background: #ffffff;
+}
+QCheckBox::indicator:checked {
+    background-color: #c4b49e;
+    border-color: #b5a48c;
+}
+QTableWidget, QListWidget {
+    background-color: #ffffff;
+    border: 1px solid #e5dfd6;
+    border-radius: 10px;
+    gridline-color: #eee9e2;
+    alternate-background-color: #faf8f5;
+    outline: none;
+}
+QTableWidget::item {
+    padding: 6px;
+}
+QTableWidget::item:selected, QListWidget::item:selected {
+    background-color: #e8dfd4;
+    color: #3d3a36;
+}
+QHeaderView::section {
+    background-color: #ebe5dc;
+    color: #3d3a36;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #ddd6cc;
+    border-right: 1px solid #e5dfd6;
+    font-weight: 600;
+}
+QHeaderView::section:first {
+    border-top-left-radius: 10px;
+}
+QHeaderView::section:last {
+    border-top-right-radius: 10px;
+    border-right: none;
+}
+QStatusBar {
+    background-color: #ebe5dc;
+    color: #6b6560;
+}
+QGroupBox {
+    background-color: #ffffff;
+    border: 1px solid #e5dfd6;
+    border-radius: 10px;
+    margin-top: 14px;
+    padding-top: 12px;
+    font-weight: 600;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 8px;
+    color: #5c564f;
+}
+
+/* Botão padrão (primário suave) */
+QPushButton {
+    background-color: #d4c4b0;
+    color: #3d3a36;
+    border: 1px solid #c4b49e;
+    border-radius: 9px;
+    padding: 8px 16px;
+    min-height: 30px;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton:hover {
+    background-color: #c4b49e;
+    border-color: #b5a48c;
+}
+QPushButton:pressed {
+    background-color: #b5a48c;
+}
+QPushButton:disabled {
+    background-color: #e8e4de;
+    color: #a39e97;
+    border-color: #ddd8d0;
+}
+
+/* Primários de ação */
+QPushButton#btnCadastrar,
+QPushButton#btnSalvarImagem,
+QPushButton#btnAdicionar,
+QPushButton#btnPromover {
+    background-color: #c9b89e;
+    border-color: #b8a78c;
+    color: #2f2c28;
+}
+QPushButton#btnCadastrar:hover,
+QPushButton#btnSalvarImagem:hover,
+QPushButton#btnAdicionar:hover,
+QPushButton#btnPromover:hover {
+    background-color: #b8a78c;
+}
+
+/* Secundários / navegação */
+QPushButton#btnExibirProdutos,
+QPushButton#btnProcurar,
+QPushButton#btnSubir,
+QPushButton#btnDescer,
+QPushButton#btnAlternar,
+QPushButton#btnRemoverAdm {
+    background-color: #ebe5dc;
+    border: 1px solid #ddd6cc;
+    color: #4a453f;
+}
+QPushButton#btnExibirProdutos:hover,
+QPushButton#btnProcurar:hover,
+QPushButton#btnSubir:hover,
+QPushButton#btnDescer:hover,
+QPushButton#btnAlternar:hover,
+QPushButton#btnRemoverAdm:hover {
+    background-color: #ddd6cc;
+}
+
+/* Cancelar */
+QPushButton#btnCancelarEdicao {
+    background-color: #f0ede8;
+    border: 1px solid #d8d2c8;
+    color: #5c564f;
+}
+QPushButton#btnCancelarEdicao:hover {
+    background-color: #e5dfd6;
+}
+
+/* Exclusão (suave, não agressivo) */
+QPushButton#btnExcluirProduto,
+QPushButton#btnExcluir,
+QPushButton#btnExcluirImagem,
+QPushButton#btnRemover,
+QPushButton#btn_removeImagem {
+    background-color: #f3dede;
+    border: 1px solid #e5c4c4;
+    color: #7a4040;
+}
+QPushButton#btnExcluirProduto:hover,
+QPushButton#btnExcluir:hover,
+QPushButton#btnExcluirImagem:hover,
+QPushButton#btnRemover:hover,
+QPushButton#btn_removeImagem:hover {
+    background-color: #ebcccc;
+    border-color: #d9b0b0;
+}
+
+/* Botões de imagem (discretos) */
+QPushButton#btnImagem1,
+QPushButton#btnImagem2,
+QPushButton#btnImagem3,
+QPushButton#btnImagem4,
+QPushButton#btnImagem5 {
+    background-color: #f0ebe4;
+    border: 1px dashed #c4b49e;
+    color: #5c564f;
+    font-weight: 500;
+    border-radius: 8px;
+}
+QPushButton#btnImagem1:hover,
+QPushButton#btnImagem2:hover,
+QPushButton#btnImagem3:hover,
+QPushButton#btnImagem4:hover,
+QPushButton#btnImagem5:hover {
+    background-color: #e5dfd6;
+    border-style: solid;
+}
+
+QScrollBar:vertical {
+    background: #f0ebe4;
+    width: 10px;
+    margin: 0;
+    border-radius: 5px;
+}
+QScrollBar::handle:vertical {
+    background: #d4c4b0;
+    border-radius: 5px;
+    min-height: 24px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+</string>
+  </property>
+  <property name="windowTitle">
+   <string>RV Store - Usuários</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="layoutPrincipal">
+
+    <item>
+     <widget class="QGroupBox" name="groupUsuarios">
+      <property name="title"><string>Usuários cadastrados</string></property>
+      <layout class="QVBoxLayout" name="layoutUsuarios">
+       <item>
+        <widget class="QLineEdit" name="lineEditBusca">
+         <property name="placeholderText"><string>Buscar por nome ou login...</string></property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="tableUsuarios">
+         <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+         <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+         <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+         <attribute name="verticalHeaderVisible"><bool>false</bool></attribute>
+         <column><property name="text"><string>ID</string></property></column>
+         <column><property name="text"><string>Nome</string></property></column>
+         <column><property name="text"><string>Login</string></property></column>
+         <column><property name="text"><string>Tipo</string></property></column>
+         <column><property name="text"><string>Cadastro</string></property></column>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="layoutBotoesUsuarios">
+         <item><widget class="QPushButton" name="btnPromover"><property name="text"><string>Promover a ADM</string></property></widget></item>
+         <item><widget class="QPushButton" name="btnRemoverAdm"><property name="text"><string>Remover ADM</string></property></widget></item>
+         <item><widget class="QPushButton" name="btnExcluir"><property name="text"><string>Excluir usuário</string></property></widget></item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

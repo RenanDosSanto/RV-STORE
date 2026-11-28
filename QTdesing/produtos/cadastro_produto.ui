@@ -1,0 +1,1148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>620</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>100</width>
+    <height>100</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>500</width>
+    <height>620</height>
+   </size>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* RVSTORE_SOFT_THEME */
+QWidget {
+    background-color: #f6f4f1;
+    color: #3d3a36;
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    font-size: 13px;
+}
+QMainWindow, QDialog, QWidget#Form, QWidget#FormLista, QWidget#MainWindow {
+    background-color: #f6f4f1;
+}
+QLabel {
+    background: transparent;
+    color: #3d3a36;
+}
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateEdit {
+    background-color: #ffffff;
+    color: #3d3a36;
+    border: 1px solid #ddd6cc;
+    border-radius: 8px;
+    padding: 7px 10px;
+    selection-background-color: #d4c4b0;
+    selection-color: #3d3a36;
+    min-height: 18px;
+}
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1px solid #c4b49e;
+    background-color: #fffcf8;
+}
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+QComboBox QAbstractItemView {
+    background: #ffffff;
+    border: 1px solid #ddd6cc;
+    selection-background-color: #e8dfd4;
+    selection-color: #3d3a36;
+}
+QTextEdit {
+    padding: 8px;
+}
+QCheckBox {
+    spacing: 8px;
+    background: transparent;
+}
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid #c4b49e;
+    background: #ffffff;
+}
+QCheckBox::indicator:checked {
+    background-color: #c4b49e;
+    border-color: #b5a48c;
+}
+QTableWidget, QListWidget {
+    background-color: #ffffff;
+    border: 1px solid #e5dfd6;
+    border-radius: 10px;
+    gridline-color: #eee9e2;
+    alternate-background-color: #faf8f5;
+    outline: none;
+}
+QTableWidget::item {
+    padding: 6px;
+}
+QTableWidget::item:selected, QListWidget::item:selected {
+    background-color: #e8dfd4;
+    color: #3d3a36;
+}
+QHeaderView::section {
+    background-color: #ebe5dc;
+    color: #3d3a36;
+    padding: 8px 10px;
+    border: none;
+    border-bottom: 1px solid #ddd6cc;
+    border-right: 1px solid #e5dfd6;
+    font-weight: 600;
+}
+QHeaderView::section:first {
+    border-top-left-radius: 10px;
+}
+QHeaderView::section:last {
+    border-top-right-radius: 10px;
+    border-right: none;
+}
+QStatusBar {
+    background-color: #ebe5dc;
+    color: #6b6560;
+}
+QGroupBox {
+    background-color: #ffffff;
+    border: 1px solid #e5dfd6;
+    border-radius: 10px;
+    margin-top: 14px;
+    padding-top: 12px;
+    font-weight: 600;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 8px;
+    color: #5c564f;
+}
+
+/* Botão padrão (primário suave) */
+QPushButton {
+    background-color: #d4c4b0;
+    color: #3d3a36;
+    border: 1px solid #c4b49e;
+    border-radius: 9px;
+    padding: 8px 16px;
+    min-height: 30px;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton:hover {
+    background-color: #c4b49e;
+    border-color: #b5a48c;
+}
+QPushButton:pressed {
+    background-color: #b5a48c;
+}
+QPushButton:disabled {
+    background-color: #e8e4de;
+    color: #a39e97;
+    border-color: #ddd8d0;
+}
+
+/* Primários de ação */
+QPushButton#btnCadastrar,
+QPushButton#btnSalvarImagem,
+QPushButton#btnAdicionar,
+QPushButton#btnPromover {
+    background-color: #c9b89e;
+    border-color: #b8a78c;
+    color: #2f2c28;
+}
+QPushButton#btnCadastrar:hover,
+QPushButton#btnSalvarImagem:hover,
+QPushButton#btnAdicionar:hover,
+QPushButton#btnPromover:hover {
+    background-color: #b8a78c;
+}
+
+/* Secundários / navegação */
+QPushButton#btnExibirProdutos,
+QPushButton#btnProcurar,
+QPushButton#btnSubir,
+QPushButton#btnDescer,
+QPushButton#btnAlternar,
+QPushButton#btnRemoverAdm {
+    background-color: #ebe5dc;
+    border: 1px solid #ddd6cc;
+    color: #4a453f;
+}
+QPushButton#btnExibirProdutos:hover,
+QPushButton#btnProcurar:hover,
+QPushButton#btnSubir:hover,
+QPushButton#btnDescer:hover,
+QPushButton#btnAlternar:hover,
+QPushButton#btnRemoverAdm:hover {
+    background-color: #ddd6cc;
+}
+
+/* Cancelar */
+QPushButton#btnCancelarEdicao {
+    background-color: #f0ede8;
+    border: 1px solid #d8d2c8;
+    color: #5c564f;
+}
+QPushButton#btnCancelarEdicao:hover {
+    background-color: #e5dfd6;
+}
+
+/* Exclusão (suave, não agressivo) */
+QPushButton#btnExcluirProduto,
+QPushButton#btnExcluir,
+QPushButton#btnExcluirImagem,
+QPushButton#btnRemover,
+QPushButton#btn_removeImagem {
+    background-color: #f3dede;
+    border: 1px solid #e5c4c4;
+    color: #7a4040;
+}
+QPushButton#btnExcluirProduto:hover,
+QPushButton#btnExcluir:hover,
+QPushButton#btnExcluirImagem:hover,
+QPushButton#btnRemover:hover,
+QPushButton#btn_removeImagem:hover {
+    background-color: #ebcccc;
+    border-color: #d9b0b0;
+}
+
+/* Botões de imagem (discretos) */
+QPushButton#btnImagem1,
+QPushButton#btnImagem2,
+QPushButton#btnImagem3,
+QPushButton#btnImagem4,
+QPushButton#btnImagem5 {
+    background-color: #f0ebe4;
+    border: 1px dashed #c4b49e;
+    color: #5c564f;
+    font-weight: 500;
+    border-radius: 8px;
+}
+QPushButton#btnImagem1:hover,
+QPushButton#btnImagem2:hover,
+QPushButton#btnImagem3:hover,
+QPushButton#btnImagem4:hover,
+QPushButton#btnImagem5:hover {
+    background-color: #e5dfd6;
+    border-style: solid;
+}
+
+QScrollBar:vertical {
+    background: #f0ebe4;
+    width: 10px;
+    margin: 0;
+    border-radius: 5px;
+}
+QScrollBar::handle:vertical {
+    background: #d4c4b0;
+    border-radius: 5px;
+    min-height: 24px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+</string>
+  </property>
+  <property name="windowTitle">
+   <string>Cadastro de Produtos</string>
+  </property>
+  <widget class="QPushButton" name="btnImagem1">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>20</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>add img -1</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblImagem1">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>200</width>
+     <height>200</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>200</width>
+     <height>200</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>200</width>
+     <height>200</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid #ddd6cc; border-radius: 10px; background-color: #ffffff;</string>
+   </property>
+   <property name="text">
+    <string>imagem -1</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtNome">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>240</y>
+     <width>201</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="placeholderText">
+    <string>Nome Produto</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblImagem2">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>20</y>
+     <width>80</width>
+     <height>70</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid #ddd6cc; border-radius: 10px; background-color: #ffffff;</string>
+   </property>
+   <property name="text">
+    <string>imagem -2</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QTextEdit" name="txtDescricao">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>270</y>
+     <width>281</width>
+     <height>151</height>
+    </rect>
+   </property>
+   <property name="contextMenuPolicy">
+    <enum>Qt::NoContextMenu</enum>
+   </property>
+   <property name="placeholderText">
+    <string>Descriçao</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtPreco">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>340</y>
+     <width>131</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="placeholderText">
+    <string>Preço</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="cmbCategoria">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>240</y>
+     <width>141</width>
+     <height>31</height>
+    </rect>
+   </property>
+   
+   <item>
+    <property name="text">
+     <string>Camiseta</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Blusa</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Calça</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Calçados</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Camisas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Regatas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Tops e Croppeds</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Bodys</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moletons</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Casacos e Jaquetas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Blazers</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Suéteres e Tricôs</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Shorts</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Bermudas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Saias</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Leggings</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Calças Jeans</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Calças de Alfaiataria</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Calças Cargo</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Calças Jogger</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Vestidos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Macacões e Macaquinhos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Conjuntos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Macacões Jeans</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Vestidos de Festa</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Vestidos Casuais</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Lingeries e Cuecas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Pijamas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Meias</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Biquínis e Maiôs</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Sungas e Saídas de Praia</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Fitness</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Leggings Fitness</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Tops Esportivos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Shorts Fitness</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Roupas de Compressão</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Tênis</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Sandálias e Rasteirinhas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Botas e Coturnos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Sapatos Sociais e Scarpins</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Chinelos e Slides</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Mocassins e Sapatilhas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Tênis Casuais</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Tênis Esportivos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Papetes</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Alpargatas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Bolsas e Mochilas</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Cintos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Bonés e Chapéus</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Carteiras</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Óculos e Relógios</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Bijuterias e Semijoias</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Colares</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Pulseiras</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Brincos</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Anéis</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Lenços e Echarpes</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Necessaires</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Masculina</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Feminina</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Infantil</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Unissex</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Plus Size</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Casual</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Social</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Esportiva</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda de Inverno</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda de Verão</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Roupas de Festa</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Roupas de Trabalho</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Moda Praia</string>
+    </property>
+   </item>
+
+  </widget>
+  <widget class="QLabel" name="label_6">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>220</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Categoria</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_7">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>270</y>
+     <width>41</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Estoque</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnCadastrar">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>500</y>
+     <width>141</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Cadastrar</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_removeImagem">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>180</y>
+     <width>111</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>remove Imagem</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnImagem2">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>60</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>add img -2</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnImagem3">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>100</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>add img -3</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnImagem4">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>140</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>add img -4</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnImagem5">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>180</y>
+     <width>91</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>add img -5</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblImagem3">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>20</y>
+     <width>80</width>
+     <height>70</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid #ddd6cc; border-radius: 10px; background-color: #ffffff;</string>
+   </property>
+   <property name="text">
+    <string>imagem -3</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblImagem4">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>100</y>
+     <width>80</width>
+     <height>70</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid #ddd6cc; border-radius: 10px; background-color: #ffffff;</string>
+   </property>
+   <property name="text">
+    <string>imagem -4</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblImagem5">
+   <property name="geometry">
+    <rect>
+     <x>310</x>
+     <y>100</y>
+     <width>80</width>
+     <height>70</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>80</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border: 1px solid #ddd6cc; border-radius: 10px; background-color: #ffffff;</string>
+   </property>
+   <property name="text">
+    <string>imagem -5</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_8">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>320</y>
+     <width>41</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Preço</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_9">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>220</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Produto</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtEstoque">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>290</y>
+     <width>113</width>
+     <height>31</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_10">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>370</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Tamanhos</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="chkTamanhoP">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>400</y>
+     <width>70</width>
+     <height>17</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>P</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="chkTamanhoM">
+   <property name="geometry">
+    <rect>
+     <x>360</x>
+     <y>400</y>
+     <width>70</width>
+     <height>17</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>M</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="chkTamanhoG">
+   <property name="geometry">
+    <rect>
+     <x>400</x>
+     <y>400</y>
+     <width>70</width>
+     <height>17</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>G</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="chkTamanhoGG">
+   <property name="geometry">
+    <rect>
+     <x>430</x>
+     <y>400</y>
+     <width>70</width>
+     <height>17</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>GG</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_11">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>430</y>
+     <width>181</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Desconto (novo valor do produto)</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtDesconto">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>450</y>
+     <width>150</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>Novo valor (opcional)</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnExibirProdutos">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>500</y>
+     <width>141</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Exibir produtos</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnCancelarEdicao">
+   <property name="geometry">
+    <rect>
+     <x>350</x>
+     <y>500</y>
+     <width>121</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Cancelar edição</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txtNumeracao">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>396</y>
+     <width>141</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="placeholderText">
+    <string>Ex: 38,39,40,41</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnExcluirProduto">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>560</y>
+     <width>141</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #c0392b; color: white; font-weight: bold;</string>
+   </property>
+   <property name="text">
+    <string>Excluir produto</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

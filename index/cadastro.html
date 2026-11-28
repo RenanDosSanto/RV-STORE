@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>RV Store - Cadastro</title>
+</head>
+<body>
+    <div id="lado-esquerdo">
+        <p id="slogan"><span class="fita1">Mais</span><span id="fita2">do que roupas,</span><br><span class="fita1">Personalidade</span></p>
+        <form id="form-cadastro">
+
+            <div class="inputs">
+                <label for="nome">Nome:</label>
+                <input id="nome" name="nome" type="text" required>
+            </div>
+            <div class="inputs">
+                <label for="login">Login:</label>
+                <input id="login" name="login" type="text" required>
+            </div>
+            <div class="inputs">
+                <label for="senha">Senha:</label>
+                <input id="senha" name="senha" type="password" minlength="4" required>
+            </div>
+            <div class="inputs">
+                <label for="confirmar">Confirmar senha:</label>
+                <input id="confirmar" name="confirmar" type="password" required>
+            </div>
+            <p id="mensagem"></p>
+            <div id="send">
+            <button type="submit">Cadastrar</button>
+            </div>
+            <a class="link-cadastro" href="index.html">Já tem conta? Entrar</a>
+        </form>
+    </div>
+
+    <div id="lado-direito">
+    </div>
+    <script src="cadastro.js"></script>
+</body>
+</html>

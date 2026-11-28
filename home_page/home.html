@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <title>RV Store</title>
+</head>
+<body>
+    <!-- Nav bar -->
+        <header id="cabecalho">
+        <nav class="nave">
+            <a class="logo-link" href="/RV%20STORE/home_page/home.html">
+                <img class="cont" src="imgs_banner/logo rvPNG.png" alt="RV Store">
+            </a>
+            <div class="busca-box">
+                <svg class="busca-icone" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="campo-busca" type="search" placeholder="Buscar produtos ou categorias..." autocomplete="off">
+                <div id="resultados-busca" class="resultados-busca"></div>
+            </div>
+            <ul class="nave-list">
+                <li><a href="/RV%20STORE/Produtos/Novidades/novidades.html">Novidades</a></li>
+                <li><a href="/RV%20STORE/Produtos/Promocoes/promocoes.html">Promoções</a></li>
+                <li><a id="link-login" href="/RV%20STORE/index/index.html">Login</a></li>
+                <li><a href="/RV%20STORE/Produtos/Compra/carrinho.html" class="link-carrinho" aria-label="Carrinho">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="8" cy="21" r="1"/>
+                    <circle cx="19" cy="21" r="1"/>
+                    <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+                    </svg></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <!-- Anuncio -->
+    <section class="carrossel">
+
+    <button id="anterior" class="seta esquerda"
+        aria-label="Banner anterior">
+        &#10094;
+    </button>
+
+    <img
+        id="banner"
+        src="imgs_banner/promo.png"
+        alt="Banner da coleção de roupas"
+    >
+
+    <button id="proximo" class="seta direita"
+        aria-label="Próximo banner">
+        &#10095;
+    </button>
+
+</section>
+
+<!-- CATEGORIAS -->
+
+
+
+<h2 class="categoriash2">NAVEGUE POR <span class="fita-1">CATEGORIAS</span></h2>
+<section class="categorias-wrap">
+    <div class="area-carrossel-categorias">
+        <button type="button" class="seta-cat anterior" aria-label="Categorias anteriores">&#10094;</button>
+        <div class="lista-categorias" id="lista-categorias">
+                <a href="/RV%20STORE/Produtos/Camisetas/camisetas.html" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/camiseta.jpg" alt="Camisetas">
+                        <p>Camisetas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/Blusas/blusas.html" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/blusa.jpg" alt="Blusas">
+                        <p>Blusas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/Calcados/calcados.html" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/tenis.jpg" alt="Calçados">
+                        <p>Calçados</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Camisas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/camisa.jpg" alt="Camisas">
+                        <p>Camisas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Regatas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/regata.jpg" alt="Regatas">
+                        <p>Regatas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Tops%20e%20Croppeds" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/blusa.jpg" alt="Tops e Croppeds">
+                        <p>Tops e Croppeds</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Bodys" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/blusa.jpg" alt="Bodys">
+                        <p>Bodys</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moletons" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/moletom.jpg" alt="Moletons">
+                        <p>Moletons</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Casacos%20e%20Jaquetas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/jaqueta.jpg" alt="Casacos e Jaquetas">
+                        <p>Casacos e Jaquetas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Blazers" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/social.jpg" alt="Blazers">
+                        <p>Blazers</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Su%C3%A9teres%20e%20Tric%C3%B4s" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/sueter.jpg" alt="Suéteres e Tricôs">
+                        <p>Suéteres e Tricôs</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Cal%C3%A7a" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/calca.jpg" alt="Calças">
+                        <p>Calças</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Shorts" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/shorts.jpg" alt="Shorts">
+                        <p>Shorts</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Bermudas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/shorts.jpg" alt="Bermudas">
+                        <p>Bermudas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Saias" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/saia.jpg" alt="Saias">
+                        <p>Saias</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Leggings" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/legging.jpg" alt="Leggings">
+                        <p>Leggings</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Cal%C3%A7as%20Jeans" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/calca.jpg" alt="Calças Jeans">
+                        <p>Calças Jeans</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Cal%C3%A7as%20de%20Alfaiataria" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/calca.jpg" alt="Calças de Alfaiataria">
+                        <p>Calças de Alfaiataria</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Cal%C3%A7as%20Cargo" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/calca.jpg" alt="Calças Cargo">
+                        <p>Calças Cargo</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Cal%C3%A7as%20Jogger" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/calca.jpg" alt="Calças Jogger">
+                        <p>Calças Jogger</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Vestidos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/vestido.jpg" alt="Vestidos">
+                        <p>Vestidos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Macac%C3%B5es%20e%20Macaquinhos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/macacao.jpg" alt="Macacões e Macaquinhos">
+                        <p>Macacões e Macaquinhos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Conjuntos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/moda.jpg" alt="Conjuntos">
+                        <p>Conjuntos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Macac%C3%B5es%20Jeans" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/macacao.jpg" alt="Macacões Jeans">
+                        <p>Macacões Jeans</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Vestidos%20de%20Festa" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/festa.jpg" alt="Vestidos de Festa">
+                        <p>Vestidos de Festa</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Vestidos%20Casuais" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/vestido.jpg" alt="Vestidos Casuais">
+                        <p>Vestidos Casuais</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Lingeries%20e%20Cuecas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/camiseta.jpg" alt="Lingeries e Cuecas">
+                        <p>Lingeries e Cuecas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Pijamas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/pijama.jpg" alt="Pijamas">
+                        <p>Pijamas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Meias" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/acessorio.jpg" alt="Meias">
+                        <p>Meias</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Biqu%C3%ADnis%20e%20Mai%C3%B4s" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/praia.jpg" alt="Biquínis e Maiôs">
+                        <p>Biquínis e Maiôs</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Sungas%20e%20Sa%C3%ADdas%20de%20Praia" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/praia.jpg" alt="Sungas e Saídas de Praia">
+                        <p>Sungas e Saídas de Praia</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Fitness" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/fitness.jpg" alt="Moda Fitness">
+                        <p>Moda Fitness</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Leggings%20Fitness" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/legging.jpg" alt="Leggings Fitness">
+                        <p>Leggings Fitness</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Tops%20Esportivos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/fitness.jpg" alt="Tops Esportivos">
+                        <p>Tops Esportivos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Shorts%20Fitness" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/fitness.jpg" alt="Shorts Fitness">
+                        <p>Shorts Fitness</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Roupas%20de%20Compress%C3%A3o" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/fitness.jpg" alt="Roupas de Compressão">
+                        <p>Roupas de Compressão</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=T%C3%AAnis" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/tenis.jpg" alt="Tênis">
+                        <p>Tênis</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Sand%C3%A1lias%20e%20Rasteirinhas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/sandalia.jpg" alt="Sandálias e Rasteirinhas">
+                        <p>Sandálias e Rasteirinhas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Botas%20e%20Coturnos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/bota.jpg" alt="Botas e Coturnos">
+                        <p>Botas e Coturnos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Sapatos%20Sociais%20e%20Scarpins" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/social.jpg" alt="Sapatos Sociais e Scarpins">
+                        <p>Sapatos Sociais e Scarpins</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Chinelos%20e%20Slides" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/chinelo.jpg" alt="Chinelos e Slides">
+                        <p>Chinelos e Slides</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Mocassins%20e%20Sapatilhas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/tenis.jpg" alt="Mocassins e Sapatilhas">
+                        <p>Mocassins e Sapatilhas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=T%C3%AAnis%20Casuais" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/tenis.jpg" alt="Tênis Casuais">
+                        <p>Tênis Casuais</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=T%C3%AAnis%20Esportivos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/tenis.jpg" alt="Tênis Esportivos">
+                        <p>Tênis Esportivos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Papetes" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/sandalia.jpg" alt="Papetes">
+                        <p>Papetes</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Alpargatas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/sandalia.jpg" alt="Alpargatas">
+                        <p>Alpargatas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Bolsas%20e%20Mochilas" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/bolsa.jpg" alt="Bolsas e Mochilas">
+                        <p>Bolsas e Mochilas</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Cintos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/cinto.jpg" alt="Cintos">
+                        <p>Cintos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Bon%C3%A9s%20e%20Chap%C3%A9us" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/bone.jpg" alt="Bonés e Chapéus">
+                        <p>Bonés e Chapéus</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Carteiras" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/acessorio.jpg" alt="Carteiras">
+                        <p>Carteiras</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=%C3%93culos%20e%20Rel%C3%B3gios" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/oculos.jpg" alt="Óculos e Relógios">
+                        <p>Óculos e Relógios</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Bijuterias%20e%20Semijoias" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/joia.jpg" alt="Bijuterias e Semijoias">
+                        <p>Bijuterias e Semijoias</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Colares" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/joia.jpg" alt="Colares">
+                        <p>Colares</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Pulseiras" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/joia.jpg" alt="Pulseiras">
+                        <p>Pulseiras</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Brincos" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/joia.jpg" alt="Brincos">
+                        <p>Brincos</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=An%C3%A9is" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/joia.jpg" alt="Anéis">
+                        <p>Anéis</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Len%C3%A7os%20e%20Echarpes" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/moda.jpg" alt="Lenços e Echarpes">
+                        <p>Lenços e Echarpes</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Necessaires" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/bolsa.jpg" alt="Necessaires">
+                        <p>Necessaires</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Masculina" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/masculina.jpg" alt="Moda Masculina">
+                        <p>Moda Masculina</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Feminina" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/feminina.jpg" alt="Moda Feminina">
+                        <p>Moda Feminina</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Infantil" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/infantil.jpg" alt="Moda Infantil">
+                        <p>Moda Infantil</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Unissex" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/moda.jpg" alt="Moda Unissex">
+                        <p>Moda Unissex</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Plus%20Size" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/moda.jpg" alt="Moda Plus Size">
+                        <p>Moda Plus Size</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Casual" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/moda.jpg" alt="Moda Casual">
+                        <p>Moda Casual</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Social" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/social.jpg" alt="Moda Social">
+                        <p>Moda Social</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Esportiva" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/fitness.jpg" alt="Moda Esportiva">
+                        <p>Moda Esportiva</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20de%20Inverno" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/jaqueta.jpg" alt="Moda de Inverno">
+                        <p>Moda de Inverno</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20de%20Ver%C3%A3o" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/praia.jpg" alt="Moda de Verão">
+                        <p>Moda de Verão</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Roupas%20de%20Festa" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/festa.jpg" alt="Roupas de Festa">
+                        <p>Roupas de Festa</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Roupas%20de%20Trabalho" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/social.jpg" alt="Roupas de Trabalho">
+                        <p>Roupas de Trabalho</p>
+                    </div>
+                </a>
+                <a href="/RV%20STORE/Produtos/categoria/categoria.html?categoria=Moda%20Praia" class="link-categoria" style="text-decoration: none;">
+                    <div class="categoria">
+                        <img src="../imgs_categorias/praia.jpg" alt="Moda Praia">
+                        <p>Moda Praia</p>
+                    </div>
+                </a>
+        </div>
+        <button type="button" class="seta-cat proximo" aria-label="Próximas categorias">&#10095;</button>
+    </div>
+</section>
+
+<!-- Vitrine Produtos -->
+
+<section class="vitrine">
+
+    <h2>NOVIDADES</h2>
+
+    <div class="area-carrossel">
+
+        <button class="seta-produto anterior">&#10094;</button>
+
+        <div class="lista-prodts" id="vitrine-novidades"></div>
+
+        <button class="seta-produto proximo">&#10095;</button>
+
+    </div>
+
+</section>
+
+<section class="vitrine">
+
+    <h2>CALÇADOS</h2>
+
+    <div class="area-carrossel">
+
+        <button class="seta-produto anterior">&#10094;</button>
+
+        <div class="lista-prodts" id="vitrine-calcados"></div>
+
+        <button class="seta-produto proximo">&#10095;</button>
+
+    </div>
+
+</section>
+
+<section class="vitrine">
+
+    <h2>CAMISETAS</h2>
+
+    <div class="area-carrossel">
+
+        <button class="seta-produto anterior">&#10094;</button>
+
+        <div class="lista-prodts" id="vitrine-camisetas"></div>
+
+        <button class="seta-produto proximo">&#10095;</button>
+
+    </div>
+
+</section>
+
+<section class="vitrine">
+
+    <h2>Blusas</h2>
+
+    <div class="area-carrossel">
+
+        <button class="seta-produto anterior">&#10094;</button>
+
+        <div class="lista-prodts" id="vitrine-blusas"></div>
+
+        <button class="seta-produto proximo">&#10095;</button>
+
+    </div>
+
+</section>
+
+<script src="produtos.js"></script>
+<script src="home.js"></script>
+    <script src="busca.js"></script>
+</body>
+</html>
